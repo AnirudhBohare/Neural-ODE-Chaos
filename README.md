@@ -63,8 +63,8 @@ An earlier version of this project reported forecasts of about 9.7 Lyapunov time
 ```bash
 pip install -r requirements.txt
 pytest                  # measuring tools reproduce known values on the true system
-python experiments.py   # 42 training runs, under an hour on 2 CPU cores
-python figures.py
+python figures.py       # rebuild the figures from the saved results
+python experiments.py   # skips runs already in results/; delete that folder to redo all 42 training runs (under an hour on 2 CPU cores)
 ```
 
 | File | Contents |

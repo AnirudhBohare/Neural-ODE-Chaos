@@ -11,3 +11,4 @@ outputs/
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
+!results/models/ode_n0_w20_s0.pt
